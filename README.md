@@ -10,7 +10,7 @@ The files in `assets/` are generic, unmodified PGlite binaries (Postgres compile
 two contrib extensions); they contain no demo data.
 
 Every visitor gets their own database in the browser tab, seeded for the current week. Changes are
-never sent anywhere and reset on reload. File uploads and imports are not available in the online demo.
+never sent anywhere and reset on reload. File uploads are not available in the online demo.
 
 **Never commit an unencrypted build.** Only the output of `pnpm demo:build` belongs in this repo.
 
